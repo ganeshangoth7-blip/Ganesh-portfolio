@@ -118,7 +118,55 @@ footer {
   <h2>ABOUT ME</h2>
   <p>Hello! I'm Ganesh. Welcome to my personal website.</p>
 </section>
+<section id="skills">
+  <h2>my skills</h2>
+  <div class="skill-list">
+    <div class="skill">computer knowledge</div>
+    <div class="skill">Html</div>
+    <div class="skill">Css</div>
+    <div class="skill">web development</div>
+    <div class="skill">python</div>
+    <div class="skill">java</div>
+    <div class="skill">digital skills</div>
+    <div class="skill">communication skill</div>
+  </div>
+</section>
 
+  <style>
+#skills {
+  padding: 50px 20px;
+  text-align: center;
+  color: white;
+}
+
+#skills h2 {
+  color: gold;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skill {
+  background: #151515;
+  border: 1px solid gold;
+  padding: 15px 22px;
+  border-radius: 12px;
+  color: white;
+  transition: 0.3s;
+}
+
+.skill:hover {
+  background: gold;
+  color: black;
+  transform: scale(1.05);
+}
+  </style>
 <section id="projects">
   <h2>MY PROJECTS</h2>
   <p>My creative projects will appear here soon.</p>
