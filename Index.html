@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ganesh | Personal Website</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #c9a227;
+}
+
+.logo {
+  color: #d4af37;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero h1 {
+  color: #d4af37;
+  font-size: 65px;
+  margin: 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+}
+
+.hero p {
+  color: #ccc;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+button {
+  background: #d4af37;
+  color: black;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+section h2 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+footer {
+  border-top: 1px solid #d4af37;
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">👑 GANESH</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h2>WELCOME TO MY WORLD</h2>
+  <h1>GANESH</h1>
+  <h2>Dream • Create • Achieve</h2>
+  <p>I'm a passionate learner who loves technology,<br>
+  creativity and building new things.</p>
+  <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+    EXPLORE MORE
+  </button>
+</div>
+
+<section id="about">
+  <h2>ABOUT ME</h2>
+  <p>Hello! I'm Ganesh. Welcome to my personal website.</p>
+</section>
+
+<section id="projects">
+  <h2>MY PROJECTS</h2>
+  <p>My creative projects will appear here soon.</p>
+</section>
+
+<section id="contact">
+  <h2>CONTACT ME</h2>
+  <p>Welcome to my world. Stay connected!</p>
+</section>
+
+<footer>
+  © 2026 GANESH. All Rights Reserved.
+</footer>
+
+</body>
+</html>
