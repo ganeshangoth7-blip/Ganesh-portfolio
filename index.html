@@ -1,206 +1,98 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta name="google-site-verification" content="xR0_npti7dJmrWQiJIyNsFYzp0lEzD5mGSEIp7WwSRQ" />
-<title>Ganesh Angoth | Personal Website</title>
-<meta name="description" content="Ganesh Angoth's
-official portfolio. explore my skills,projects and personal
-website.">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Lava Bites | Taste the Universe</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  background: #080808;
-  color: white;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  padding: 25px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #c9a227;
-}
-
-.logo {
-  color: #d4af37;
-  font-size: 28px;
-  font-weight: bold;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-}
-
-.hero {
-  min-height: 80vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 30px;
-}
-
-.hero h1 {
-  color: #d4af37;
-  font-size: 65px;
-  margin: 20px;
-}
-
-.hero h2 {
-  font-size: 28px;
-}
-
-.hero p {
-  color: #ccc;
-  margin: 20px;
-  line-height: 1.6;
-}
-
-button {
-  background: #d4af37;
-  color: black;
-  padding: 14px 28px;
-  border: none;
-  border-radius: 25px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-section {
-  padding: 50px 20px;
-  text-align: center;
-}
-
-section h2 {
-  color: #d4af37;
-  margin-bottom: 20px;
-}
-
-footer {
-  border-top: 1px solid #d4af37;
-  padding: 20px;
-  text-align: center;
-  color: #aaa;
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#10091f;color:white}
+header{padding:22px;text-align:center;background:#1c1033}
+header h1{color:#e8a5ff;font-size:30px}
+header p{color:#ddd;margin-top:8px}
+nav{padding:15px;text-align:center;background:#291543}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+.hero{text-align:center;padding:90px 20px;background:linear-gradient(135deg,#241047,#6a2385,#160b2d)}
+.hero h2{font-size:40px;margin-bottom:15px}
+.hero p{font-size:18px;margin-bottom:25px}
+.btn{display:inline-block;padding:13px 25px;background:#f2a2ff;color:#240d38;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:55px 20px;text-align:center}
+section h2{font-size:30px;color:#e8a5ff;margin-bottom:25px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;max-width:1000px;margin:auto}
+.card{background:#26153d;padding:25px;border-radius:18px;border:1px solid #754b91}
+.card .emoji{font-size:55px;margin-bottom:15px}
+.card h3{margin-bottom:12px;color:#f0b6ff}
+.card p{color:#ddd;line-height:1.6}
+.about{background:#1c1033;line-height:1.8}
+footer{background:#080512;padding:30px;text-align:center;color:#ccc}
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">👑 GANESH</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<h1>🌌 GALAXY LAVA BITES</h1>
+<p>Taste the Universe • Feel the Magic</p>
 </header>
 
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
 <div class="hero" id="home">
-  <h2>WELCOME TO MY WORLD</h2>
-  <h1>GANESH</h1>
-  <h2>Dream • Create • Achieve</h2>
-  <p>I'm a passionate learner who loves technology,<br>
-  creativity and building new things.</p>
-  <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
-    EXPLORE MORE
-  </button>
+<h2>Welcome to Our Galaxy!</h2>
+<p>Discover a universe of delicious flavours.</p>
+<a class="btn" href="#products">Explore Products</a>
 </div>
 
-<section id="about">
-  <h2>ABOUT ME</h2>
-  <p>Hello! I'm Ganesh. Welcome to my personal website.</p>
-</section>
-<section id="skills">
-  <h2>my skills</h2>
-  <div class="skill-list">
-    <div class="skill">computer knowledge</div>
-    <div class="skill">Html</div>
-    <div class="skill">Css</div>
-    <div class="skill">web development</div>
-    <div class="skill">python</div>
-    <div class="skill">java</div>
-    <div class="skill">digital skills</div>
-    <div class="skill">communication skill</div>
-  </div>
-</section>
+<section id="products">
+<h2>Our Products 🚀</h2>
+<div class="products">
 
-  <style>
-#skills {
-  padding: 50px 20px;
-  text-align: center;
-  color: white;
-}
+<div class="card">
+<div class="emoji">🍫</div>
+<h3>Galaxy Choco Bites</h3>
+<p>Delicious chocolate-inspired bites.</p>
+</div>
 
-#skills h2 {
-  color: gold;
-  font-size: 32px;
-  margin-bottom: 30px;
-}
+<div class="card">
+<div class="emoji">🥜</div>
+<h3>Nutty Crunch Bites</h3>
+<p>A tasty combination of nuts and crunch.</p>
+</div>
 
-.skills-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 15px;
-}
+<div class="card">
+<div class="emoji">🍪</div>
+<h3>Cosmic Crunch Cookies</h3>
+<p>Crunchy cookies for your happy moments.</p>
+</div>
 
-.skill {
-  background: #151515;
-  border: 1px solid gold;
-  padding: 15px 22px;
-  border-radius: 12px;
-  color: white;
-  transition: 0.3s;
-}
+<div class="card">
+<div class="emoji">🍌</div>
+<h3>Galaxy Sweet Bites</h3>
+<p>A sweet treat made for food lovers.</p>
+</div>
 
-.skill:hover {
-  background: gold;
-  color: black;
-  transform: scale(1.05);
-}
-  </style>
-<section id="projects">
-  <h2>MY PROJECTS</h2>
-  <p>My creative projects will appear here soon.</p>
+</div>
 </section>
 
-  <section id="projects">
-  <h2>My Projects</h2>
+<section class="about" id="about">
+<h2>About Our Brand</h2>
+<p>Galaxy Lava Bites is a brand built around creativity, taste and happiness. Our dream is to bring exciting food experiences to everyone.</p>
+</section>
 
-  <div class="project-card">
-    <h3>My Personal Website</h3>
-    <p>My first personal portfolio website.</p>
-  </div>
-
-  <div class="project-card">
-    <h3>Python Projects</h3>
-    <p>Learning Python and building new projects.</p>
-  </div>
-
-  <div class="project-card">
-    <h3>Future Projects</h3>
-    <p>More exciting projects coming soon!</p>
-  </div>
-  </section>
 <section id="contact">
-  <h2>CONTACT ME</h2>
-  <p>Welcome to my world. Stay connected!</p>
+<h2>Let's Connect 💜</h2>
+<p>Interested in our products? Contact us for enquiries and orders.</p>
+<br>
+<a class="btn" href="https://wa.me/91YOURNUMBER">Order on WhatsApp</a>
 </section>
 
 <footer>
-  © 2026 GANESH. All Rights Reserved.
+<p>© 2026 Galaxy Lava Bites. All Rights Reserved.</p>
+<p>Made with ❤️ by Ganesh</p>
 </footer>
 
 </body>
