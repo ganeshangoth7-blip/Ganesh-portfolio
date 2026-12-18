@@ -5,15 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Galaxy Lava Bites | Taste the Universe</title>
 <meta name="description" content="Galaxy Lava Bites - delicious chocolate snacks, cookies and cakes. Taste the Universe!">
+<meta name="theme-color" content="#10091f">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;background:#10091f;color:white}
 header{padding:25px 15px;text-align:center;background:#1c1033}
 header h1{color:#e8a5ff;font-size:30px}
 header p{color:#ddd;margin-top:10px}
-nav{padding:15px;text-align:center;background:#291543}
-nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+nav{padding:15px;text-align:center;background:#291543;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin:8px;font-weight:bold;font-size:14px}
+nav a:hover{color:#ffca70}
 .hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#241047,#6a2385,#160b2d)}
 .hero h2{font-size:36px;margin-bottom:15px}
 .hero p{font-size:17px;margin-bottom:25px}
@@ -23,14 +26,14 @@ color:#240d38;border:0;border-radius:9px;text-decoration:none;
 font-weight:bold;cursor:pointer
 }
 section{padding:50px 18px;text-align:center}
-section h2{font-size:30px;color:#e8a5ff;margin-bottom:20px}
+section h2{font-size:28px;color:#e8a5ff;margin-bottom:20px}
 .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1100px;margin:30px auto}
 .card{background:#26153d;padding:15px;border-radius:18px;border:1px solid #754b91}
 .card img{width:100%;height:210px;object-fit:cover;border-radius:12px}
 .card h3{color:#f0b6ff;margin:15px 0 10px}
 .card p{color:#ddd;line-height:1.6}
 .card h4{color:#ffca70;margin:12px;font-size:20px}
-.pack{color:#e8a5ff;font-weight:bold;margin:8px}
+.pack{color:#e8a5ff!important;font-weight:bold;margin:8px}
 .card-actions{display:flex;gap:8px;margin-top:12px}
 .card-actions button{flex:1;font-size:13px;padding:12px 5px}
 .add-btn{background:#f2a2ff}
@@ -40,20 +43,39 @@ section h2{font-size:30px;color:#e8a5ff;margin-bottom:20px}
 .cart-item{display:flex;justify-content:space-between;gap:12px;align-items:center;max-width:600px;margin:12px auto;padding:12px;background:#26153d;border-radius:10px}
 .cart-item button{padding:6px 10px;border:0;border-radius:5px;cursor:pointer}
 .cart-total{font-size:22px;color:#ffca70;margin:20px}
-.checkout{max-width:600px;margin:25px auto;background:#26153d;padding:22px;border-radius:15px;text-align:left}
-.checkout h3{color:#e8a5ff;margin:15px 0}
-.checkout input,.checkout textarea,.checkout select{
+.checkout,.review-box,.track-box{max-width:600px;margin:25px auto;background:#26153d;padding:22px;border-radius:15px;text-align:left}
+.checkout h3,.review-box h3,.track-box h3{color:#e8a5ff;margin:15px 0}
+.checkout input,.checkout textarea,.checkout select,
+.review-box input,.review-box textarea,.review-box select,
+.track-box input{
 width:100%;padding:13px;margin:8px 0 15px;border:1px solid #754b91;
 border-radius:8px;background:#10091f;color:white;font-size:16px
 }
-.checkout label{color:#eee}
-.checkout button{width:100%;margin-top:10px}
+.checkout label,.review-box label,.track-box label{color:#eee}
+.checkout button,.review-box button,.track-box button{width:100%;margin-top:10px}
 .note{font-size:13px;color:#ccc;line-height:1.6;margin-top:12px}
 #order-message{color:#ffca70}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;max-width:1000px;margin:25px auto}
+.feature{background:#26153d;border:1px solid #754b91;border-radius:15px;padding:24px;line-height:1.7}
+.feature h3{color:#ffca70;margin-bottom:10px}
+.feature-icon{font-size:35px;margin-bottom:10px}
+.gold{color:#ffca70}
+.coupon-area{max-width:600px;margin:20px auto;padding:18px;background:#26153d;border-radius:12px}
+.coupon-area input{width:65%;padding:12px;border:1px solid #754b91;border-radius:8px;background:#10091f;color:white}
+.coupon-area button{padding:12px;border:0;border-radius:8px;background:#ffca70;color:#240d38;font-weight:bold;cursor:pointer}
+.gift-label{display:flex;align-items:center;gap:10px;margin:15px 0;color:#ffca70}
+.gift-label input{width:auto}
+.review{background:#26153d;padding:17px;border-radius:12px;margin:12px auto;max-width:600px;text-align:left;border:1px solid #754b91;line-height:1.7}
+.review strong{color:#ffca70}
+.faq-item{max-width:750px;margin:12px auto;background:#26153d;border-radius:10px;padding:17px;text-align:left;line-height:1.7}
+.faq-item summary{cursor:pointer;color:#ffca70;font-weight:bold}
+.faq-item p{margin-top:10px;color:#ddd}
 footer{background:#080512;padding:30px;text-align:center;color:#ccc;line-height:1.8}
+footer a{color:#e8a5ff;text-decoration:none}
+.status{color:#ffca70;margin-top:15px;line-height:1.7}
 @media(max-width:480px){
 .hero h2{font-size:29px}
-nav a{margin:5px;font-size:14px}
+nav a{margin:5px;font-size:12px}
 .cart-item{flex-wrap:wrap}
 }
 </style>
@@ -71,6 +93,8 @@ nav a{margin:5px;font-size:14px}
 <a href="#products">Products</a>
 <a href="#about">About</a>
 <a href="#cart">Cart</a>
+<a href="#reviews">Reviews</a>
+<a href="#track">Tracking</a>
 <a href="#contact">Contact</a>
 </nav>
 
@@ -91,10 +115,18 @@ nav a{margin:5px;font-size:14px}
 <div id="cart-items">Your cart is empty.</div>
 <div class="cart-total" id="cart-total">Total: ₹0</div>
 
-<div class="checkout" id="checkout">
-<h3>📦 Delivery Details</h3>
+<div class="coupon-area">
+<h3 class="gold">🎟️ Special Coupon</h3>
+<p>Use GALAXY10 for 10% off!</p>
+<input id="coupon-code" placeholder="Enter coupon code">
+<button type="button" onclick="applyCoupon()">Apply</button>
+<p id="coupon-message" class="note"></p>
+</div>
 
+<div class="checkout">
+<h3>📦 Delivery Details</h3>
 <form id="checkout-form">
+
 <label>Full Name</label>
 <input type="text" id="customer-name" placeholder="Enter your name" required>
 
@@ -113,6 +145,11 @@ nav a{margin:5px;font-size:14px}
 <label>6-Digit PIN Code</label>
 <input type="text" id="customer-pincode" placeholder="Enter 6-digit PIN code" maxlength="6" inputmode="numeric" pattern="[0-9]{6}" required>
 
+<label class="gift-label">
+<input type="checkbox" id="gift-pack">
+🎁 Add Gift Packaging (+₹30)
+</label>
+
 <h3>💳 Select Payment Method</h3>
 <select id="payment-method" required>
 <option value="">Choose payment method</option>
@@ -124,9 +161,7 @@ nav a{margin:5px;font-size:14px}
 <button class="btn" type="submit">Continue to Place Order</button>
 
 <p class="note">
-PIN Code format will be checked. Actual delivery availability requires a courier or serviceability connection.
-Online payments require an activated payment gateway.
-This checkout is a preview until the order and payment backend is connected.
+This checkout is a preview. Actual orders and online payments require a connected order backend and payment gateway.
 </p>
 </form>
 <p id="order-message" class="note"></p>
@@ -134,18 +169,144 @@ This checkout is a preview until the order and payment backend is connected.
 </section>
 
 <section class="about" id="about">
-<h2>About Our Brand 💜</h2>
+<h2>💜 About Our Brand</h2>
 <p>Galaxy Lava Bites is a brand built around creativity, taste and happiness. Our dream is to bring exciting food experiences to everyone.</p>
+
+<div class="feature-grid">
+<div class="feature">
+<div class="feature-icon">🌌</div>
+<h3>Our Story</h3>
+<p>A little idea with a big dream. Welcome to our chocolate galaxy!</p>
+</div>
+<div class="feature">
+<div class="feature-icon">🍫</div>
+<h3>Our Products</h3>
+<p>Explore delicious chocolate-inspired treats and exciting flavours.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">💜</div>
+<h3>Our Promise</h3>
+<p>We aim to make every bite a happy experience.</p>
+</div>
+</div>
+</section>
+
+<section id="gift">
+<h2>🎁 Gift Packaging</h2>
+<div class="feature-grid">
+<div class="feature">
+<div class="feature-icon">🎀</div>
+<h3>Make It Special</h3>
+<p>Choose gift packaging during checkout for an extra-special presentation.</p>
+<p class="gold">Gift packaging: ₹30</p>
+</div>
+</div>
+</section>
+
+<section id="reviews">
+<h2>⭐ Customer Reviews</h2>
+<p>Share your experience with Galaxy Lava Bites.</p>
+
+<div class="review-box">
+<form id="review-form">
+<label>Your Name</label>
+<input id="review-name" placeholder="Enter your name" required>
+
+<label>Your Rating</label>
+<select id="review-rating" required>
+<option value="">Select rating</option>
+<option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+<option value="4">⭐⭐⭐⭐ - Very Good</option>
+<option value="3">⭐⭐⭐ - Good</option>
+<option value="2">⭐⭐ - Okay</option>
+<option value="1">⭐ - Needs Improvement</option>
+</select>
+
+<label>Your Review</label>
+<textarea id="review-text" rows="4" placeholder="Write your experience..." required></textarea>
+
+<button class="btn" type="submit">Submit Review</button>
+</form>
+<p class="note">Reviews entered here are saved only in this browser. They are not sent to the business automatically.</p>
+</div>
+<div id="review-list"></div>
+</section>
+
+<section id="track">
+<h2>📦 Order Tracking</h2>
+<div class="track-box">
+<h3>Track Your Order</h3>
+<label>Enter Order ID</label>
+<input id="tracking-id" placeholder="Enter your order ID">
+<button class="btn" type="button" onclick="trackOrder()">Track Order</button>
+<p id="tracking-result" class="status"></p>
+<p class="note">Live courier tracking will be available after connecting an order management and courier service.</p>
+</div>
+</section>
+
+<section id="club">
+<h2>🌟 Galaxy Club</h2>
+<div class="feature-grid">
+<div class="feature">
+<div class="feature-icon">🎉</div>
+<h3>Welcome to Galaxy Club</h3>
+<p>Stay connected with Galaxy Lava Bites for product updates, special offers and future loyalty rewards.</p>
+<p class="gold">More exciting rewards coming soon!</p>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<h2>❓ Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<details>
+<summary>How can I place an order?</summary>
+<p>Select a product, add it to your cart and fill in the delivery details.</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>What payment methods are available?</summary>
+<p>PhonePe, Google Pay and Cash on Delivery are listed. Online payment processing needs an activated payment gateway.</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>How do I check delivery availability?</summary>
+<p>Enter your 6-digit PIN code in the delivery form. Actual serviceability needs a courier connection.</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>Can I order gift packaging?</summary>
+<p>Yes. Select the gift packaging option during checkout. It adds ₹30 to the cart total.</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>How can I contact Galaxy Lava Bites?</summary>
+<p>Use the contact details below for enquiries.</p>
+</details>
+</div>
 </section>
 
 <section id="contact">
-<h2>Let's Connect 💜</h2>
+<h2>💌 Let's Connect</h2>
 <p>Interested in our products? Contact us for enquiries.</p>
+<p style="margin-top:15px">
+<a class="btn" href="https://wa.me/916303544889" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</p>
 </section>
 
 <footer>
 <p>© 2026 Galaxy Lava Bites. All Rights Reserved.</p>
 <p>Made with ❤️ by Ganesh</p>
+<p><a href="#home">Back to Top ↑</a></p>
 </footer>
 
 <script>
@@ -162,9 +323,11 @@ const products = [
 {name:"Galaxy Cakes Bite",price:299,image:"IMG-20261217-WA0000(9).jpg",description:"Soft and tasty mini chocolate cake bites."}
 ];
 
-let cart = [];
+let cart=[];
+let couponApplied=false;
+let couponDiscount=0;
 
-const productList = document.getElementById("product-list");
+const productList=document.getElementById("product-list");
 
 products.forEach((product,index)=>{
 const card=document.createElement("div");
@@ -178,17 +341,26 @@ card.innerHTML=`
 <div class="card-actions">
 <button class="add-btn" onclick="addToCart(${index})">Add to Cart</button>
 <button class="buy-btn" onclick="buyNow(${index})">Buy Now</button>
-</div>
-`;
+</div>`;
 productList.appendChild(card);
 });
 
+function getSubtotal(){
+return cart.reduce((sum,item)=>sum+products[item.index].price*item.quantity,0);
+}
+
+function getTotal(){
+let total=getSubtotal();
+if(couponApplied) total-=couponDiscount;
+if(document.getElementById("gift-pack").checked) total+=30;
+return Math.max(0,total);
+}
+
 function addToCart(index){
 const found=cart.find(item=>item.index===index);
-if(found){found.quantity++;}
-else{cart.push({index,quantity:1});}
+if(found) found.quantity++;
+else cart.push({index,quantity:1});
 renderCart();
-alert(products[index].name+" added to cart!");
 }
 
 function buyNow(index){
@@ -201,30 +373,19 @@ function changeQuantity(index,change){
 const item=cart.find(item=>item.index===index);
 if(!item)return;
 item.quantity+=change;
-if(item.quantity<=0){
-cart=cart.filter(item=>item.index!==index);
-}
+if(item.quantity<=0) cart=cart.filter(item=>item.index!==index);
 renderCart();
 }
 
 function renderCart(){
 const container=document.getElementById("cart-items");
-const totalElement=document.getElementById("cart-total");
-
 if(cart.length===0){
 container.textContent="Your cart is empty.";
-totalElement.textContent="Total: ₹0";
-return;
-}
-
+}else{
 container.innerHTML="";
-let total=0;
-
 cart.forEach(item=>{
 const product=products[item.index];
 const subtotal=product.price*item.quantity;
-total+=subtotal;
-
 const div=document.createElement("div");
 div.className="cart-item";
 div.innerHTML=`
@@ -237,9 +398,42 @@ div.innerHTML=`
 </div>`;
 container.appendChild(div);
 });
-
-totalElement.textContent="Total: ₹"+total;
 }
+updateTotal();
+}
+
+function updateTotal(){
+const subtotal=getSubtotal();
+const discount=couponApplied?couponDiscount:0;
+const gift=document.getElementById("gift-pack").checked?30:0;
+const total=Math.max(0,subtotal-discount+gift);
+document.getElementById("cart-total").innerHTML=
+`Subtotal: ₹${subtotal}<br>
+Discount: -₹${discount}<br>
+Gift packaging: ₹${gift}<br>
+<strong>Total: ₹${total}</strong>`;
+}
+
+function applyCoupon(){
+const code=document.getElementById("coupon-code").value.trim().toUpperCase();
+const message=document.getElementById("coupon-message");
+if(code==="GALAXY10"){
+if(getSubtotal()===0){
+message.textContent="Add a product before applying the coupon.";
+return;
+}
+couponApplied=true;
+couponDiscount=Math.round(getSubtotal()*0.10);
+message.textContent="GALAXY10 applied! You saved ₹"+couponDiscount+".";
+}else{
+couponApplied=false;
+couponDiscount=0;
+message.textContent="Invalid coupon code.";
+}
+updateTotal();
+}
+
+document.getElementById("gift-pack").addEventListener("change",updateTotal);
 
 document.getElementById("checkout-form").addEventListener("submit",function(event){
 event.preventDefault();
@@ -261,26 +455,63 @@ if(!/^[0-9]{10}$/.test(phone)){
 alert("Please enter a valid 10-digit mobile number.");
 return;
 }
-
 if(!/^[0-9]{6}$/.test(pincode)){
 alert("Please enter a valid 6-digit PIN Code.");
 return;
 }
-
 if(!name||!address||!city||!state||!payment){
 alert("Please fill all delivery details.");
 return;
 }
 
-const total=cart.reduce((sum,item)=>sum+products[item.index].price*item.quantity,0);
-
+const total=getTotal();
 document.getElementById("order-message").textContent=
 "Checkout details checked for "+name+
 ". PIN Code: "+pincode+
 ". Total: ₹"+total+
 ". Selected payment: "+payment+
-". This is not a confirmed order yet; payment and order services must be connected.";
+". This is a preview only, not a confirmed order. Connect an order backend to receive real orders.";
 });
+
+function loadReviews(){
+const reviews=JSON.parse(localStorage.getItem("galaxyReviews")||"[]");
+const list=document.getElementById("review-list");
+list.innerHTML="";
+reviews.forEach(review=>{
+const div=document.createElement("div");
+div.className="review";
+const title=document.createElement("strong");
+title.textContent=review.name+" • "+ "⭐".repeat(review.rating);
+const content=document.createElement("p");
+content.textContent=review.text;
+div.appendChild(title);
+div.appendChild(content);
+list.appendChild(div);
+});
+}
+
+document.getElementById("review-form").addEventListener("submit",function(event){
+event.preventDefault();
+const review={
+name:document.getElementById("review-name").value.trim(),
+rating:Number(document.getElementById("review-rating").value),
+text:document.getElementById("review-text").value.trim()
+};
+const reviews=JSON.parse(localStorage.getItem("galaxyReviews")||"[]");
+reviews.unshift(review);
+localStorage.setItem("galaxyReviews",JSON.stringify(reviews));
+this.reset();
+loadReviews();
+alert("Your review has been saved in this browser.");
+});
+
+function trackOrder(){
+document.getElementById("tracking-result").textContent=
+"Live tracking is not connected yet. Once an order management and courier service is connected, you can track your order here.";
+}
+
+loadReviews();
+renderCart();
 </script>
 
 </body>
