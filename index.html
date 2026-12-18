@@ -1,142 +1,60 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Galaxy Lava Bites | Taste the Universe</title>
-<meta name="description" content="Galaxy lava bites -
- Delicious sweet snacks,liquid lava,cripsy lava and crunch
- lava. Taste the universe!">
- 
+<meta name="description" content="Galaxy Lava Bites - delicious chocolate snacks, cookies and cakes. Taste the Universe!">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-
-body{
-font-family:Arial,sans-serif;
-background:#10091f;
-color:white;
-}
-
-header{
-padding:25px 15px;
-text-align:center;
-background:#1c1033;
-}
-
-header h1{
-color:#e8a5ff;
-font-size:30px;
-}
-
+body{font-family:Arial,sans-serif;background:#10091f;color:white}
+header{padding:25px 15px;text-align:center;background:#1c1033}
+header h1{color:#e8a5ff;font-size:30px}
 header p{color:#ddd;margin-top:10px}
-
-nav{
-padding:15px;
-text-align:center;
-background:#291543;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin:10px;
-font-weight:bold;
-}
-
-.hero{
-text-align:center;
-padding:85px 20px;
-background:linear-gradient(135deg,#241047,#6a2385,#160b2d);
-}
-
+nav{padding:15px;text-align:center;background:#291543}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#241047,#6a2385,#160b2d)}
 .hero h2{font-size:36px;margin-bottom:15px}
 .hero p{font-size:17px;margin-bottom:25px}
-
-.btn{
-display:inline-block;
-padding:13px 25px;
-background:#f2a2ff;
-color:#240d38;
-border-radius:30px;
-text-decoration:none;
-font-weight:bold;
+.btn,.add-btn,.buy-btn{
+display:inline-block;padding:13px 22px;background:#f2a2ff;
+color:#240d38;border:0;border-radius:9px;text-decoration:none;
+font-weight:bold;cursor:pointer
 }
-
-section{
-padding:50px 18px;
-text-align:center;
+section{padding:50px 18px;text-align:center}
+section h2{font-size:30px;color:#e8a5ff;margin-bottom:20px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;max-width:1100px;margin:30px auto}
+.card{background:#26153d;padding:15px;border-radius:18px;border:1px solid #754b91}
+.card img{width:100%;height:210px;object-fit:cover;border-radius:12px}
+.card h3{color:#f0b6ff;margin:15px 0 10px}
+.card p{color:#ddd;line-height:1.6}
+.card h4{color:#ffca70;margin:12px;font-size:20px}
+.pack{color:#e8a5ff;font-weight:bold;margin:8px}
+.card-actions{display:flex;gap:8px;margin-top:12px}
+.card-actions button{flex:1;font-size:13px;padding:12px 5px}
+.add-btn{background:#f2a2ff}
+.buy-btn{background:#ffca70}
+.about{background:#1c1033;line-height:1.8}
+#cart{background:#1c1033}
+.cart-item{display:flex;justify-content:space-between;gap:12px;align-items:center;max-width:600px;margin:12px auto;padding:12px;background:#26153d;border-radius:10px}
+.cart-item button{padding:6px 10px;border:0;border-radius:5px;cursor:pointer}
+.cart-total{font-size:22px;color:#ffca70;margin:20px}
+.checkout{max-width:600px;margin:25px auto;background:#26153d;padding:22px;border-radius:15px;text-align:left}
+.checkout h3{color:#e8a5ff;margin:15px 0}
+.checkout input,.checkout textarea,.checkout select{
+width:100%;padding:13px;margin:8px 0 15px;border:1px solid #754b91;
+border-radius:8px;background:#10091f;color:white;font-size:16px
 }
-
-section h2{
-font-size:30px;
-color:#e8a5ff;
-margin-bottom:20px;
-}
-
-.products{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:22px;
-max-width:1100px;
-margin:30px auto;
-}
-
-.card{
-background:#26153d;
-padding:15px;
-border-radius:18px;
-border:1px solid #754b91;
-}
-
-.card img{
-width:100%;
-height:210px;
-object-fit:cover;
-border-radius:12px;
-}
-
-.card h3{
-color:#f0b6ff;
-margin:15px 0 10px;
-}
-
-.card p{
-color:#ddd;
-line-height:1.6;
-}
-
-.card h4{
-color:#ffca70;
-margin:12px;
-font-size:20px;
-}
-
-.card a{
-display:block;
-background:#f2a2ff;
-color:#240d38;
-padding:12px;
-border-radius:9px;
-text-decoration:none;
-font-weight:bold;
-margin-top:12px;
-}
-
-.about{
-background:#1c1033;
-line-height:1.8;
-}
-
-footer{
-background:#080512;
-padding:30px;
-text-align:center;
-color:#ccc;
-}
-
+.checkout label{color:#eee}
+.checkout button{width:100%;margin-top:10px}
+.note{font-size:13px;color:#ccc;line-height:1.6;margin-top:12px}
+#order-message{color:#ffca70}
+footer{background:#080512;padding:30px;text-align:center;color:#ccc;line-height:1.8}
 @media(max-width:480px){
 .hero h2{font-size:29px}
 nav a{margin:5px;font-size:14px}
+.cart-item{flex-wrap:wrap}
 }
 </style>
 </head>
@@ -152,6 +70,7 @@ nav a{margin:5px;font-size:14px}
 <a href="#home">Home</a>
 <a href="#products">Products</a>
 <a href="#about">About</a>
+<a href="#cart">Cart</a>
 <a href="#contact">Contact</a>
 </nav>
 
@@ -164,99 +83,53 @@ nav a{margin:5px;font-size:14px}
 <section id="products">
 <h2>🌌 Our Galaxy Collection</h2>
 <p>Discover Your Favourite Chocolate Galaxy!</p>
+<div class="products" id="product-list"></div>
+</section>
 
-<div class="products">
+<section id="cart">
+<h2>🛒 Your Shopping Cart</h2>
+<div id="cart-items">Your cart is empty.</div>
+<div class="cart-total" id="cart-total">Total: ₹0</div>
 
-<div class="card">
-<img src="IMG-20261217-WA0000.jpg" alt="Galaxy Lava Bites">
-<h3>Galaxy Lava Bites</h3>
-<p>Delicious chocolate-filled sweet snacks.</p>
-<p>Weight: 50g</p>
-<h4>₹299</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Lava%20Bites">Order Now</a>
-</div>
+<div class="checkout" id="checkout">
+<h3>📦 Delivery Details</h3>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(1).jpg" alt="Galaxy Liquid Lava">
-<h3>Galaxy Liquid Lava</h3>
-<p>Rich and smooth liquid chocolate delight.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Liquid%20Lava">Order Now</a>
-</div>
+<form id="checkout-form">
+<label>Full Name</label>
+<input type="text" id="customer-name" placeholder="Enter your name" required>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(2).jpg" alt="Galaxy Crispy Lava">
-<h3>Galaxy Crispy Lava</h3>
-<p>Crunchy outside, chocolate goodness inside.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Crispy%20Lava">Order Now</a>
-</div>
+<label>Mobile Number</label>
+<input type="tel" id="customer-phone" placeholder="10-digit mobile number" maxlength="10" pattern="[0-9]{10}" required>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(3).jpg" alt="Galaxy Crunch Lava">
-<h3>Galaxy Crunch Lava</h3>
-<p>A delicious crunchy chocolate experience.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Crunch%20Lava">Order Now</a>
-</div>
+<label>House Number & Street</label>
+<textarea id="customer-address" rows="3" placeholder="Enter full delivery address" required></textarea>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(4).jpg" alt="Galaxy Classic Lava">
-<h3>Galaxy Classic Lava</h3>
-<p>Classic chocolate flavour for everyone.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Classic%20Lava">Order Now</a>
-</div>
+<label>City</label>
+<input type="text" id="customer-city" placeholder="Enter city" required>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(5).jpg" alt="White Galaxy">
-<h3>White Galaxy</h3>
-<p>Smooth and creamy white chocolate delight.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20White%20Galaxy">Order Now</a>
-</div>
+<label>State</label>
+<input type="text" id="customer-state" placeholder="Enter state" required>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(6).jpg" alt="Nutty Blast">
-<h3>Nutty Blast</h3>
-<p>A tasty chocolate and nut combination.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Nutty%20Blast">Order Now</a>
-</div>
+<label>6-Digit PIN Code</label>
+<input type="text" id="customer-pincode" placeholder="Enter 6-digit PIN code" maxlength="6" inputmode="numeric" pattern="[0-9]{6}" required>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(7).jpg" alt="Galaxy CHO Crackles">
-<h3>Galaxy CHO Crackles</h3>
-<p>Chocolate crackles with a crispy bite.</p>
-<p>Weight: 50g</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20CHO%20Crackles">Order Now</a>
-</div>
+<h3>💳 Select Payment Method</h3>
+<select id="payment-method" required>
+<option value="">Choose payment method</option>
+<option value="PhonePe">PhonePe</option>
+<option value="Google Pay">Google Pay</option>
+<option value="Cash on Delivery">Cash on Delivery</option>
+</select>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(8).jpg" alt="Galaxy Lava Cookies">
-<h3>Galaxy Lava Cookies</h3>
-<p>Delicious cookies with chocolate goodness.</p>
-<p>Weight: 2 Cookies</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Lava%20Cookies">Order Now</a>
-</div>
+<button class="btn" type="submit">Continue to Place Order</button>
 
-<div class="card">
-<img src="IMG-20261217-WA0000(9).jpg" alt="Galaxy Cakes Bite">
-<h3>Galaxy Cakes Bite</h3>
-<p>Soft and tasty mini chocolate cake bites.</p>
-<p>Weight: 2 Pieces</p>
-<h4>Price Coming Soon</h4>
-<a href="https://wa.me/916303544889?text=I%20want%20Galaxy%20Cakes%20Bite">Order Now</a>
-</div>
-
+<p class="note">
+PIN Code format will be checked. Actual delivery availability requires a courier or serviceability connection.
+Online payments require an activated payment gateway.
+This checkout is a preview until the order and payment backend is connected.
+</p>
+</form>
+<p id="order-message" class="note"></p>
 </div>
 </section>
 
@@ -267,15 +140,148 @@ nav a{margin:5px;font-size:14px}
 
 <section id="contact">
 <h2>Let's Connect 💜</h2>
-<p>Interested in our products? Contact us for enquiries and orders.</p>
-<br>
-<a class="btn" href="https://wa.me/916303544889?text=Hi%20Galaxy%20Lava%20Bites">Order on WhatsApp 💬</a>
+<p>Interested in our products? Contact us for enquiries.</p>
 </section>
 
 <footer>
 <p>© 2026 Galaxy Lava Bites. All Rights Reserved.</p>
 <p>Made with ❤️ by Ganesh</p>
 </footer>
+
+<script>
+const products = [
+{name:"Galaxy Lava Bites",price:349,image:"IMG-20261217-WA0000.jpg",description:"Delicious chocolate-filled sweet snacks."},
+{name:"Galaxy Liquid Lava",price:299,image:"IMG-20261217-WA0000(1).jpg",description:"Rich and smooth liquid chocolate delight."},
+{name:"Galaxy Crispy Lava",price:299,image:"IMG-20261217-WA0000(2).jpg",description:"Crunchy outside, chocolate goodness inside."},
+{name:"Galaxy Crunch Lava",price:299,image:"IMG-20261217-WA0000(3).jpg",description:"A delicious crunchy chocolate experience."},
+{name:"Galaxy Classic Lava",price:399,image:"IMG-20261217-WA0000(4).jpg",description:"Classic chocolate flavour for everyone."},
+{name:"White Galaxy",price:299,image:"IMG-20261217-WA0000(5).jpg",description:"Smooth and creamy white chocolate delight."},
+{name:"Nutty Blast",price:299,image:"IMG-20261217-WA0000(6).jpg",description:"A tasty chocolate and nut combination."},
+{name:"Galaxy CHO Crackles",price:249,image:"IMG-20261217-WA0000(7).jpg",description:"Chocolate crackles with a crispy bite."},
+{name:"Galaxy Lava Cookies",price:199,image:"IMG-20261217-WA0000(8).jpg",description:"Delicious cookies with chocolate goodness."},
+{name:"Galaxy Cakes Bite",price:299,image:"IMG-20261217-WA0000(9).jpg",description:"Soft and tasty mini chocolate cake bites."}
+];
+
+let cart = [];
+
+const productList = document.getElementById("product-list");
+
+products.forEach((product,index)=>{
+const card=document.createElement("div");
+card.className="card";
+card.innerHTML=`
+<img src="${product.image}" alt="${product.name}">
+<h3>${product.name}</h3>
+<p>${product.description}</p>
+<p class="pack">Pack of 6</p>
+<h4>1 × ₹${product.price}</h4>
+<div class="card-actions">
+<button class="add-btn" onclick="addToCart(${index})">Add to Cart</button>
+<button class="buy-btn" onclick="buyNow(${index})">Buy Now</button>
+</div>
+`;
+productList.appendChild(card);
+});
+
+function addToCart(index){
+const found=cart.find(item=>item.index===index);
+if(found){found.quantity++;}
+else{cart.push({index,quantity:1});}
+renderCart();
+alert(products[index].name+" added to cart!");
+}
+
+function buyNow(index){
+cart=[{index:index,quantity:1}];
+renderCart();
+document.getElementById("cart").scrollIntoView({behavior:"smooth"});
+}
+
+function changeQuantity(index,change){
+const item=cart.find(item=>item.index===index);
+if(!item)return;
+item.quantity+=change;
+if(item.quantity<=0){
+cart=cart.filter(item=>item.index!==index);
+}
+renderCart();
+}
+
+function renderCart(){
+const container=document.getElementById("cart-items");
+const totalElement=document.getElementById("cart-total");
+
+if(cart.length===0){
+container.textContent="Your cart is empty.";
+totalElement.textContent="Total: ₹0";
+return;
+}
+
+container.innerHTML="";
+let total=0;
+
+cart.forEach(item=>{
+const product=products[item.index];
+const subtotal=product.price*item.quantity;
+total+=subtotal;
+
+const div=document.createElement("div");
+div.className="cart-item";
+div.innerHTML=`
+<div><strong>${product.name}</strong><br>
+₹${product.price} × ${item.quantity} = ₹${subtotal}</div>
+<div>
+<button type="button" onclick="changeQuantity(${item.index},-1)">−</button>
+<strong>${item.quantity}</strong>
+<button type="button" onclick="changeQuantity(${item.index},1)">+</button>
+</div>`;
+container.appendChild(div);
+});
+
+totalElement.textContent="Total: ₹"+total;
+}
+
+document.getElementById("checkout-form").addEventListener("submit",function(event){
+event.preventDefault();
+
+if(cart.length===0){
+alert("Please add a product to your cart first.");
+return;
+}
+
+const name=document.getElementById("customer-name").value.trim();
+const phone=document.getElementById("customer-phone").value.trim();
+const address=document.getElementById("customer-address").value.trim();
+const city=document.getElementById("customer-city").value.trim();
+const state=document.getElementById("customer-state").value.trim();
+const pincode=document.getElementById("customer-pincode").value.trim();
+const payment=document.getElementById("payment-method").value;
+
+if(!/^[0-9]{10}$/.test(phone)){
+alert("Please enter a valid 10-digit mobile number.");
+return;
+}
+
+if(!/^[0-9]{6}$/.test(pincode)){
+alert("Please enter a valid 6-digit PIN Code.");
+return;
+}
+
+if(!name||!address||!city||!state||!payment){
+alert("Please fill all delivery details.");
+return;
+}
+
+const total=cart.reduce((sum,item)=>sum+products[item.index].price*item.quantity,0);
+
+document.getElementById("order-message").textContent=
+"Checkout details checked for "+name+
+". PIN Code: "+pincode+
+". Total: ₹"+total+
+". Selected payment: "+payment+
+". This is not a confirmed order yet; payment and order services must be connected.";
+});
+</script>
 
 </body>
 </html>
