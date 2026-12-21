@@ -79,9 +79,6 @@ nav a{margin:5px;font-size:12px}
 .cart-item{flex-wrap:wrap}
 }
 </style>
-  </style>
-
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 
 <body>
@@ -313,13 +310,6 @@ This checkout is a preview. Actual orders and online payments require a connecte
 </footer>
 
 <script>
-  const SUPABASE_URL = "PASTE_YOUR_API_URL";
-const SUPABASE_PUBLISHABLE_KEY = "PASTE_YOUR_PUBLISHABLE_KEY";
-
-const supabaseClient = window.supabase.createClient(
-  SUPABASE_URL,
-  SUPABASE_PUBLISHABLE_KEY
-);
 const products = [
 {name:"Galaxy Lava Bites",price:349,image:"IMG-20261217-WA0000.jpg",description:"Delicious chocolate-filled sweet snacks."},
 {name:"Galaxy Liquid Lava",price:299,image:"IMG-20261217-WA0000(1).jpg",description:"Rich and smooth liquid chocolate delight."},
